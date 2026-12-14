@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mano Libera · Ordini</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button class="tab" data-action="dep" data-dep="cucina">Cucina <b id="n-cucina">0</b></button>
+  <button class="tab" data-action="dep" data-dep="bevande">Bevande <b id="n-bevande">0</b></button>
+  <span class="spacer"></span>
+  <span id="status">Collegamento…</span>
+  <button class="small" data-action="snap" id="snap">Snap: sì</button>
+  <button class="small" data-action="new">+ Ordine</button>
+  <button class="small" id="reset" data-action="reset">Reset</button>
+</header>
+
+<main id="list"></main>
+
+<footer id="ready"></footer>
+
+<div id="picker" hidden>
+  <div class="box">
+    <h2 id="picker-title"></h2>
+    <output id="typed"></output>
+    <p id="typed-warn"></p>
+    <div id="keypad">
+      <button data-action="digit" data-n="1">1</button><button data-action="digit" data-n="2">2</button><button data-action="digit" data-n="3">3</button><button data-action="digit" data-n="4">4</button><button data-action="digit" data-n="5">5</button><button data-action="digit" data-n="6">6</button><button data-action="digit" data-n="7">7</button><button data-action="digit" data-n="8">8</button><button data-action="digit" data-n="9">9</button>
+      <button data-action="erase">⌫</button><button data-action="digit" data-n="0">0</button>
+      <button id="enter" data-action="enter">Invio</button>
+    </div>
+    <button class="wide" data-action="close">Annulla</button>
+  </div>
+</div>
+
+<div id="toast" hidden><span id="toast-text"></span><button data-action="undo">Annulla</button></div>
+
+<img id="preview" alt="">
+<div id="cursor" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
